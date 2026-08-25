@@ -65,3 +65,12 @@ elif numero < 0:
     print("El número es negativo.")
 else:
     print("El número es cero.")    
+
+# Ejercicio 6
+print("\n===== Ejercicio 6 =====")
+numeros = [10, 25, 8, 40, 15, 30]
+
+print("1. Lista completa:", numeros)
+print("2. Primer elemento:", numeros[0])
+print("3. Último elemento:", numeros[-1])
+print("4. Cantidad de elementos:", len(numeros))    
