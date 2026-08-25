@@ -98,3 +98,19 @@ limite = int(input("Ingrese un número: "))
 
 for i in range(1, limite + 1):
     print(i)        
+
+# Ejercicio 10
+print("\n===== Ejercicio 10 =====")
+alumnos = ["Ana", "Pedro", "Laura", "Juan"]
+notas = [8, 5, 9, 4]
+
+for i in range(len(alumnos)):
+    nombre = alumnos[i]
+    nota = notas[i]
+
+    if nota >= 6:
+        estado = "Aprobado"
+    else:
+        estado = "Desaprobado"
+
+    print(f"{nombre} - {nota} - {estado}")    
