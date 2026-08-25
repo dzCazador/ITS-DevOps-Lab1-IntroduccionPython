@@ -74,3 +74,10 @@ print("1. Lista completa:", numeros)
 print("2. Primer elemento:", numeros[0])
 print("3. Último elemento:", numeros[-1])
 print("4. Cantidad de elementos:", len(numeros))    
+
+# Ejercicio 7
+print("\n===== Ejercicio 7 =====")
+nombres = ["Ana", "Pedro", "Laura", "Juan", "Sofía"]
+
+for nombre in nombres:
+    print(nombre)
