@@ -45,3 +45,12 @@ if num2 != 0:
     print(f"Resto de la división: {num1 % num2}")
 else:
     print("No se puede dividir por cero.")
+
+# Ejercicio 4
+print("\n===== Ejercicio 4 =====")
+edad = int(input("Ingrese su edad: "))
+
+if edad >= 18:
+    print("Es mayor de edad.")
+else:
+    print("Es menor de edad.")
